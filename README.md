@@ -1,12 +1,32 @@
-# React + Vite
+# k72.ca
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A front-end study of the k72.ca agency site, rebuilt in React to practise layout and motion.
 
-Currently, two official plugins are available:
+![k72.ca screenshot](https://github.com/user-attachments/assets/03b826e9-1256-4c71-97d4-f1921169860d)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**Live:** https://k72-ca-lemon.vercel.app
 
-## Expanding the ESLint configuration
+> A learning project. Not affiliated with K72.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## What's in it
+
+- A home page with a full-screen background video
+- Hero text and bottom text layered over the video
+- Routes for `/agence` and `/projects`
+
+## Built with
+
+React 19, Vite, Tailwind CSS 4, React Router 7.
+
+## Run it locally
+
+```bash
+git clone https://github.com/sambhavvoswal/k72.ca.git
+cd k72.ca
+npm install
+npm run dev
+```
+
+## Status
+
+In progress. The home page is built; the Agence and Projects pages are still placeholders.
